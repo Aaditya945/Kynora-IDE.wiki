@@ -10,3 +10,4 @@
 - [AI Tutor and Privacy](AI-Tutor-and-Privacy)
 - [Troubleshooting](Troubleshooting)
 - [Project Status and Licensing](Project-Status-and-Licensing)
+- [About the Creator and Journey](About-the-Creator-and-Journey)
